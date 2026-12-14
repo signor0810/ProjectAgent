@@ -2,7 +2,7 @@
 
 These are the plans for building the PM framework (S0–S6 experiment loop, Gates A–D) as **A2A role packages**. The roles themselves are built **inside the company** by a Claude Code session, using company skills. This folder gives that session the intent, the contracts and the rules.
 
-Targets: A2A engine 5.0.0 / protocol 3 (`D:/Project/a2a/base/docs_v3/claude/ARCHITECTURE_v3.html`). Design source: `../agent_role_specs/00–09`, `../PM_a2a_plan.html` (12-06, partly superseded; see the review).
+Targets: A2A engine 5.0.0 / protocol 3 (`D:/Project/a2a/base/docs_v3/claude/ARCHITECTURE_v3.html`). Design source: `../agent_role_specs/00–09`.
 
 ## Files
 
