@@ -5,3 +5,6 @@ _backup_*/
 *.stackdump
 __pycache__/
 .gstack/
+
+# Local README backups (not published)
+README_local.md
