@@ -1,0 +1,7 @@
+# Old backups, archives and crash dumps stay out of version control
+2_pm_design/_old/
+_backup_*/
+*.zip
+*.stackdump
+__pycache__/
+.gstack/
